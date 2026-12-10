@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pizza-di-casabona.renatocaresia.chatgpt.site/sitemap.xml

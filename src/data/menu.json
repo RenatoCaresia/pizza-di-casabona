@@ -1,0 +1,210 @@
+{
+  "edition": "Dezembro de 2026",
+  "monthly": {
+    "name": "Pizza al Cinghiale",
+    "ingredients": "Pomodori pelati San Marzano, mozzarella di bufala, linguiça de javali artesanal e alho-poró.",
+    "price": 89
+  },
+  "categories": [
+    {
+      "id": "speciali",
+      "label": "Speciali",
+      "items": [
+        {
+          "name": "Tartufo di Casabona",
+          "ingredients": "Fior di latte, cogumelos assados na manteiga, stracciatella, geleia de damasco e salsa de trufas negras.",
+          "price": 114,
+          "tags": ["sem molho", "mais pedida"]
+        },
+        {
+          "name": "Al Capone",
+          "ingredients": "Fior di latte, gorgonzola, cebola roxa caramelizada e crisp de presunto Parma.",
+          "price": 74,
+          "tags": ["sem molho"]
+        },
+        {
+          "name": "Pavarotti",
+          "ingredients": "San Marzano, stracciatella, presunto Parma, tomate cereja, rúcula e lascas de parmesão.",
+          "price": 75
+        },
+        {
+          "name": "Parma",
+          "ingredients": "Fior di latte, stracciatella, presunto Parma e raspas de limão-siciliano.",
+          "price": 72,
+          "tags": ["sem molho"]
+        },
+        {
+          "name": "Diavola",
+          "ingredients": "San Marzano, fior di latte, manjericão, salame peperoni artesanal e mel.",
+          "price": 68
+        },
+        {
+          "name": "Bellucci",
+          "ingredients": "San Marzano, scamorza defumada, peperoni artesanal, creme de parmesão e parmesão ralado.",
+          "price": 74
+        },
+        {
+          "name": "Calabresa",
+          "ingredients": "San Marzano, calabresa artesanal, fior di latte, cebola roxa, orégano e azeite extravirgem.",
+          "price": 72
+        },
+        {
+          "name": "Quattro Formaggi",
+          "ingredients": "Fior di latte, gorgonzola, scamorza defumada e parmesão.",
+          "price": 63,
+          "tags": ["sem molho"]
+        }
+      ]
+    },
+    {
+      "id": "rosse",
+      "label": "Rosse",
+      "items": [
+        {
+          "name": "Margherita Verace",
+          "ingredients": "San Marzano, mozzarella di bufala, manjericão, parmesão e azeite extravirgem.",
+          "price": 64
+        },
+        {
+          "name": "Marinara",
+          "ingredients": "San Marzano, manjericão, alho, orégano, parmesão e azeite.",
+          "price": 56,
+          "tags": ["sem mozzarella"]
+        },
+        {
+          "name": "Pietra",
+          "ingredients": "San Marzano, bufala, peperoni artesanal, cebola roxa, parmesão e azeite.",
+          "price": 71
+        },
+        {
+          "name": "Capricciosa",
+          "ingredients": "San Marzano, fior di latte, presunto cozido, cogumelos, alcachofras marinadas, azeitonas pretas, manjericão e parmesão.",
+          "price": 73
+        },
+        {
+          "name": "Zucchini",
+          "ingredients": "San Marzano, abobrinhas marinadas, tomatinho cereja, parmesão e azeite.",
+          "price": 58,
+          "tags": ["sem mozzarella"]
+        },
+        {
+          "name": "Napoletana",
+          "ingredients": "San Marzano, fior di latte, manjericão, aliche, azeitona preta, parmesão e azeite.",
+          "price": 72,
+          "tags": ["contém aliche"]
+        }
+      ]
+    },
+    {
+      "id": "bianche",
+      "label": "Bianche",
+      "items": [
+        {
+          "name": "Bianca",
+          "ingredients": "Bufala, manjericão, parmesão, azeite e raspas de limão-siciliano.",
+          "price": 60,
+          "tags": ["sem molho"]
+        },
+        {
+          "name": "Bocelli",
+          "ingredients": "Base de parmesão, cebola roxa, azeitonas pretas e gorgonzola.",
+          "price": 59,
+          "tags": ["sem molho"]
+        },
+        {
+          "name": "Mortadella al Pistacchio",
+          "ingredients": "Fior di latte, mortadela com pistache, stracciatella e pistache.",
+          "price": 77,
+          "tags": ["sem molho"]
+        }
+      ]
+    },
+    {
+      "id": "calzoni",
+      "label": "Calzoni",
+      "items": [
+        {
+          "name": "Calzone Napoletano",
+          "ingredients": "Ricota fresca, peperoni artesanal, fior di latte, pimenta-do-reino, manjericão e crosta de margherita.",
+          "price": 80
+        }
+      ]
+    },
+    {
+      "id": "dolci",
+      "label": "Dolci",
+      "items": [
+        {
+          "name": "Calzone de Brigadeiro",
+          "ingredients": "Brigadeiro caseiro e flor de sal. Serve duas pessoas.",
+          "price": 55
+        },
+        {
+          "name": "Pistacchio e Fior",
+          "ingredients": "Brigadeiro caseiro, pistache e flor de sal.",
+          "price": 58
+        }
+      ]
+    },
+    {
+      "id": "bebidas",
+      "label": "Bebidas & Vinhos",
+      "items": [
+        {
+          "name": "Sem álcool",
+          "ingredients": "Refrigerantes em lata, água e suco de uva integral."
+        },
+        {
+          "name": "Cervejas",
+          "ingredients": "Heineken, Corona e Corona Zero."
+        },
+        {
+          "name": "Barolo DOCG Fratelli",
+          "ingredients": "Vinho italiano."
+        },
+        {
+          "name": "Chianti Ruffino DOCG",
+          "ingredients": "Vinho italiano."
+        },
+        {
+          "name": "Cartuxa Colheita",
+          "ingredients": "Vinho português."
+        },
+        {
+          "name": "Pizzato",
+          "ingredients": "Merlot, Tannat, Chardonnay, Alicante Bouschet e Sauvignon Blanc."
+        },
+        {
+          "name": "Zapa",
+          "ingredients": "Malbec, Rosé e Special Blend."
+        }
+      ]
+    },
+    {
+      "id": "emporio",
+      "label": "Empório",
+      "items": [
+        {
+          "name": "Limoncello artesanal",
+          "ingredients": "350 ml"
+        },
+        {
+          "name": "Molho pomodoro pelati",
+          "ingredients": "300 ml"
+        },
+        {
+          "name": "Sardella da casa",
+          "ingredients": "130 ml"
+        },
+        {
+          "name": "Azeite extravirgem Luglio",
+          "ingredients": "500 ml"
+        },
+        {
+          "name": "Pão italiano de 48h de fermentação",
+          "ingredients": "450 g"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "timeZone": "America/Sao_Paulo",
+  "days": [
+    {
+      "day": "domingo",
+      "opens": "18:00",
+      "closes": "22:30"
+    },
+    {
+      "day": "segunda",
+      "opens": null,
+      "closes": null
+    },
+    {
+      "day": "terça",
+      "opens": null,
+      "closes": null
+    },
+    {
+      "day": "quarta",
+      "opens": "18:00",
+      "closes": "22:30"
+    },
+    {
+      "day": "quinta",
+      "opens": "18:00",
+      "closes": "22:30"
+    },
+    {
+      "day": "sexta",
+      "opens": "18:00",
+      "closes": "22:30"
+    },
+    {
+      "day": "sábado",
+      "opens": "18:00",
+      "closes": "22:30"
+    }
+  ]
+}

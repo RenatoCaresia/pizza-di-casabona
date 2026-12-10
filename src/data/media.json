@@ -1,0 +1,107 @@
+{
+  "hero": {
+    "caption": "Pizza saindo do forno na pá.",
+    "alt": "Pizza da casa saindo do forno na pá",
+    "files": [],
+    "width": 1920,
+    "height": 1080
+  },
+  "chef": {
+    "caption": "Eduardo Casabona no balcão.",
+    "alt": "Eduardo Casabona abrindo a massa no balcão",
+    "files": [],
+    "width": 1000,
+    "height": 800
+  },
+  "tartufo": {
+    "caption": "Tartufo di Casabona em detalhe.",
+    "alt": "Tartufo di Casabona com cogumelos, stracciatella e salsa de trufas",
+    "files": [],
+    "width": 1000,
+    "height": 800
+  },
+  "counter": {
+    "caption": "O balcão e o forno ao fundo.",
+    "alt": "Balcão da pizzaria de frente para o forno",
+    "files": [],
+    "width": 1000,
+    "height": 800
+  },
+  "instagram1": {
+    "caption": "Massa aberta à mão",
+    "alt": "Massa aberta à mão",
+    "files": [],
+    "width": 1000,
+    "height": 800
+  },
+  "instagram2": {
+    "caption": "O cornicione",
+    "alt": "O cornicione",
+    "files": [],
+    "width": 1000,
+    "height": 800
+  },
+  "instagram3": {
+    "caption": "Manjericão fresco",
+    "alt": "Manjericão fresco",
+    "files": [],
+    "width": 1000,
+    "height": 800
+  },
+  "instagram4": {
+    "caption": "Pizza na pá",
+    "alt": "Pizza na pá",
+    "files": [],
+    "width": 1000,
+    "height": 800
+  },
+  "instagram5": {
+    "caption": "Arcos do salão",
+    "alt": "Arcos do salão",
+    "files": [],
+    "width": 1000,
+    "height": 800
+  },
+  "instagram6": {
+    "caption": "Farinha na bancada",
+    "alt": "Farinha na bancada",
+    "files": [],
+    "width": 1000,
+    "height": 800
+  },
+  "emporio1": {
+    "caption": "Limoncello artesanal",
+    "alt": "Limoncello artesanal",
+    "files": [],
+    "width": 1000,
+    "height": 800
+  },
+  "emporio2": {
+    "caption": "Molho pomodoro pelati",
+    "alt": "Molho pomodoro pelati",
+    "files": [],
+    "width": 1000,
+    "height": 800
+  },
+  "emporio3": {
+    "caption": "Sardella da casa",
+    "alt": "Sardella da casa",
+    "files": [],
+    "width": 1000,
+    "height": 800
+  },
+  "emporio4": {
+    "caption": "Azeite extravirgem Luglio",
+    "alt": "Azeite extravirgem Luglio",
+    "files": [],
+    "width": 1000,
+    "height": 800
+  },
+  "emporio5": {
+    "caption": "Pão italiano de 48h de fermentação",
+    "alt": "Pão italiano de 48h de fermentação",
+    "files": [],
+    "width": 1000,
+    "height": 800
+  }
+}
