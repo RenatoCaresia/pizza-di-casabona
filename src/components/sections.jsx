@@ -17,14 +17,14 @@ import menu from "../data/menu.json";
 import hours from "../data/hours.json";
 export function Hero({ base }) {
   // TODO: receber foto autorizada em alta resolução e, opcionalmente, o vídeo do forno.
-  const real = media.hero.files.length > 0;
+  const hasCover = media.hero.files.length > 0;
   return (
     <section
       id="inicio"
-      className={"hero" + (real ? " hero-real" : "")}
+      className={"hero" + (hasCover ? " hero-real" : "")}
       aria-labelledby="hero-title"
     >
-      {real && (
+      {hasCover && (
         <Picture
           base={base}
           id="hero"
@@ -65,7 +65,7 @@ export function Hero({ base }) {
           </p>
         </div>
         <figure className="hero-art">
-          {!real && (
+          {!hasCover && (
             <picture>
               <source
                 type="image/avif"
@@ -99,7 +99,10 @@ export function Hero({ base }) {
             </picture>
           )}
           <Seal />
-          {!real && (
+          {hasCover && media.hero.credit && (
+            <figcaption className="image-credit">{media.hero.credit}</figcaption>
+          )}
+          {!hasCover && (
             <figcaption>
               Gravura provisória · Foto prevista: pizza saindo do forno.
             </figcaption>

@@ -1,31 +1,169 @@
 {
   "hero": {
     "caption": "Pizza saindo do forno na pá.",
-    "alt": "Pizza da casa saindo do forno na pá",
-    "files": [],
-    "width": 1920,
-    "height": 1080
+    "alt": "Pizza na pá diante da abertura iluminada do forno.",
+    "files": [
+      {
+        "type": "image/avif",
+        "path": "assets/estudos/01-pizza-na-pa-480.avif",
+        "width": 480
+      },
+      {
+        "type": "image/webp",
+        "path": "assets/estudos/01-pizza-na-pa-480.webp",
+        "width": 480
+      },
+      {
+        "type": "image/avif",
+        "path": "assets/estudos/01-pizza-na-pa-768.avif",
+        "width": 768
+      },
+      {
+        "type": "image/webp",
+        "path": "assets/estudos/01-pizza-na-pa-768.webp",
+        "width": 768
+      },
+      {
+        "type": "image/avif",
+        "path": "assets/estudos/01-pizza-na-pa-1200.avif",
+        "width": 1200
+      },
+      {
+        "type": "image/webp",
+        "path": "assets/estudos/01-pizza-na-pa-1200.webp",
+        "width": 1200
+      },
+      {
+        "type": "image/avif",
+        "path": "assets/estudos/01-pizza-na-pa-1672.avif",
+        "width": 1672
+      },
+      {
+        "type": "image/webp",
+        "path": "assets/estudos/01-pizza-na-pa-1672.webp",
+        "width": 1672
+      }
+    ],
+    "width": 1672,
+    "height": 940,
+    "credit": "Imagem gerada por IA"
   },
   "chef": {
     "caption": "Eduardo Casabona no balcão.",
-    "alt": "Eduardo Casabona abrindo a massa no balcão",
-    "files": [],
-    "width": 1000,
-    "height": 800
+    "alt": "Representação de Eduardo Casabona abrindo um disco de massa com as mãos.",
+    "files": [
+      {
+        "type": "image/avif",
+        "path": "assets/estudos/02-eduardo-abrindo-a-massa-480.avif",
+        "width": 480
+      },
+      {
+        "type": "image/webp",
+        "path": "assets/estudos/02-eduardo-abrindo-a-massa-480.webp",
+        "width": 480
+      },
+      {
+        "type": "image/avif",
+        "path": "assets/estudos/02-eduardo-abrindo-a-massa-800.avif",
+        "width": 800
+      },
+      {
+        "type": "image/webp",
+        "path": "assets/estudos/02-eduardo-abrindo-a-massa-800.webp",
+        "width": 800
+      },
+      {
+        "type": "image/avif",
+        "path": "assets/estudos/02-eduardo-abrindo-a-massa-1280.avif",
+        "width": 1280
+      },
+      {
+        "type": "image/webp",
+        "path": "assets/estudos/02-eduardo-abrindo-a-massa-1280.webp",
+        "width": 1280
+      }
+    ],
+    "width": 1280,
+    "height": 1024,
+    "credit": "Imagem gerada por IA"
   },
   "tartufo": {
     "caption": "Tartufo di Casabona em detalhe.",
-    "alt": "Tartufo di Casabona com cogumelos, stracciatella e salsa de trufas",
-    "files": [],
-    "width": 1000,
-    "height": 800
+    "alt": "Detalhe da Tartufo com cogumelos, stracciatella, geleia de damasco e salsa de trufas negras.",
+    "files": [
+      {
+        "type": "image/avif",
+        "path": "assets/estudos/03-tartufo-di-casabona-480.avif",
+        "width": 480
+      },
+      {
+        "type": "image/webp",
+        "path": "assets/estudos/03-tartufo-di-casabona-480.webp",
+        "width": 480
+      },
+      {
+        "type": "image/avif",
+        "path": "assets/estudos/03-tartufo-di-casabona-800.avif",
+        "width": 800
+      },
+      {
+        "type": "image/webp",
+        "path": "assets/estudos/03-tartufo-di-casabona-800.webp",
+        "width": 800
+      },
+      {
+        "type": "image/avif",
+        "path": "assets/estudos/03-tartufo-di-casabona-1280.avif",
+        "width": 1280
+      },
+      {
+        "type": "image/webp",
+        "path": "assets/estudos/03-tartufo-di-casabona-1280.webp",
+        "width": 1280
+      }
+    ],
+    "width": 1280,
+    "height": 1024,
+    "credit": "Imagem gerada por IA"
   },
   "counter": {
     "caption": "O balcão e o forno ao fundo.",
-    "alt": "Balcão da pizzaria de frente para o forno",
-    "files": [],
-    "width": 1000,
-    "height": 800
+    "alt": "Vista ilustrativa do balcão, dos arcos de tijolo e da boca do forno.",
+    "files": [
+      {
+        "type": "image/avif",
+        "path": "assets/estudos/04-vista-do-balcao-480.avif",
+        "width": 480
+      },
+      {
+        "type": "image/webp",
+        "path": "assets/estudos/04-vista-do-balcao-480.webp",
+        "width": 480
+      },
+      {
+        "type": "image/avif",
+        "path": "assets/estudos/04-vista-do-balcao-800.avif",
+        "width": 800
+      },
+      {
+        "type": "image/webp",
+        "path": "assets/estudos/04-vista-do-balcao-800.webp",
+        "width": 800
+      },
+      {
+        "type": "image/avif",
+        "path": "assets/estudos/04-vista-do-balcao-1280.avif",
+        "width": 1280
+      },
+      {
+        "type": "image/webp",
+        "path": "assets/estudos/04-vista-do-balcao-1280.webp",
+        "width": 1280
+      }
+    ],
+    "width": 1280,
+    "height": 853,
+    "credit": "Imagem gerada por IA"
   },
   "instagram1": {
     "caption": "Massa aberta à mão",

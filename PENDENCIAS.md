@@ -4,11 +4,11 @@ A prévia usa os dados do briefing de dezembro de 2026. Cada linha abaixo identi
 
 | Onde | Material ou confirmação | Estado na prévia |
 | --- | --- | --- |
-| Capa | Fotografia horizontal em alta resolução da pizza saindo do forno na pá. Opcionalmente, vídeo curto, mudo, em loop, com pôster e até 3 MB | Gravura editorial provisória, identificada na legenda |
-| A Casa | Retrato de Eduardo Casabona abrindo a massa no balcão | Quadro com legenda |
+| Capa | Validar a imagem para o lançamento público ou fornecer a fotografia autorizada da pizza na pá | Estudo gerado por IA com referência no Instagram da casa |
+| A Casa | Validar a representação de Eduardo ou fornecer o retrato autorizado | Estudo gerado por IA do chef abrindo a massa |
 | A Casa | Frase real do chef e aprovação da redação final | Espaço identificado, sem frase atribuída |
-| Tartufo | Foto de detalhe da Tartufo di Casabona | Quadro com legenda |
-| O Balcão | Foto do balcão de frente para o forno | Quadro com legenda |
+| Tartufo | Validar a apresentação da pizza ou fornecer a fotografia autorizada | Detalhe da Tartufo gerado por IA |
+| O Balcão | Validar a composição do salão ou fornecer a fotografia autorizada | Vista do balcão e do forno gerada por IA |
 | Empório | Cinco fotos dos produtos: limoncello, molho, sardella, azeite e pão | Cinco quadros identificados |
 | Instagram | Seis fotos autorizadas: massa aberta, cornicione, manjericão, pizza na pá, arcos e farinha | Seis quadros identificados, vinculados ao perfil |
 | Avaliações | Depoimento real do Google ou Tripadvisor, nome ou inicial, autorização de reprodução e URL da avaliação | Espaço identificado |

@@ -215,7 +215,10 @@ export function Photo({ id, base, motif = "basil", className = "" }) {
       }
     >
       {m.files.length ? (
-        <Picture id={id} base={base} />
+        <>
+          <Picture id={id} base={base} />
+          {m.credit && <figcaption className="image-credit">{m.credit}</figcaption>}
+        </>
       ) : (
         <>
           <div className="matting" aria-hidden="true">

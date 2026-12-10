@@ -28,6 +28,8 @@ Em `src/data/contacts.json`, atualize endereço, coordenadas, número telefônic
 
 ## Fotos
 
+A prévia usa quatro estudos gerados por IA a partir do Instagram da casa na capa, em A Casa, na Tartufo e em O Balcão. Os arquivos AVIF e WebP estão em `public/assets/estudos/`. Cada entrada em `src/data/media.json` inclui um campo `credit`, exibido na imagem. Ao substituir um estudo por uma foto autorizada, atualize esse campo com o crédito correspondente.
+
 Guarde fotos autorizadas em `public/assets/fotos/`. Exporte versões WebP e, quando possível, AVIF, com a mesma proporção em cada grupo. Use nomes sem espaços. Em `src/data/media.json`, selecione o espaço apropriado e configure o texto alternativo em português, as dimensões da foto maior e a lista `files`.
 
 ```json
@@ -62,5 +64,6 @@ Os cliques em pedidos, WhatsApp, rotas e ligação registram no `dataLayer` o ev
 - Logo original extraído do campo de marca da [Goomer](https://static.goomer.app/stores/32794/products/mobile_menu/templates/43087/logo_v1593021305.png). Arquivo preservado em `public/assets/logo-original.png`. A versão WebP mantém a marca, e o favicon é um recorte da fatia original.
 - Fontes Bodoni Moda e Jost obtidas no Google Fonts, hospedadas localmente com as licenças OFL em `public/fonts/`.
 - Mapa construído a partir das vias públicas do [OpenStreetMap](https://www.openstreetmap.org/copyright). O ponto usa as coordenadas da Goomer.
-- A gravura da capa é uma ilustração provisória gerada para o projeto com a ferramenta de imagens integrada. As versões responsivas ficam em `public/assets/gravura-*.avif` e `public/assets/gravura-*.webp`. O briefing de geração está em `ARTE.txt`.
+- As quatro cenas da prévia foram geradas com base nas publicações oficiais da [pizza na pá](https://www.instagram.com/pizzadicasabona/p/DgTLIMkJxfl/), do [chef](https://www.instagram.com/pizzadicasabona/p/DXJe5-EkTSi/), da [Tartufo](https://www.instagram.com/pizzadicasabona/p/DgiwjGoJVqM/) e do [salão](https://www.instagram.com/pizzadicasabona/p/DTbddzHiS5l/).
+- A gravura original continua disponível como alternativa de capa quando `hero.files` está vazio. Seu briefing está em `ARTE.txt`.
 - Cardápio e dados da casa fornecidos pelo cliente. As colocações e o lançamento da Tartufo também constam na [matéria do DGABC](https://www.dgabc.com.br/Noticia/4318065/pizzaria-de-santos-entre-melhores-da-america-latina-e-opcao-no-litoral).
